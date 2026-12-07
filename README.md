@@ -4,7 +4,7 @@
 
 ---
 
-10+ years building production web applications across eCommerce, healthcare, logistics, real estate, and SaaS. I've worked with Fast 50 companies and contributed to platforms exceeding $1B in valuation. I bring engineering depth and business thinking to every project -- I hold a BBA in Marketing, which means I build systems that are technically sound and aligned with real business goals.
+8+ years building production web applications across eCommerce, healthcare, logistics, real estate, and SaaS. I've worked with Fast 50 companies and contributed to platforms exceeding $1B in valuation. I bring engineering depth and business thinking to every project -- I hold a BBA in Marketing, which means I build systems that are technically sound and aligned with real business goals.
 
 I specialize in AI-assisted development, agentic systems, and workflow automation as part of my everyday engineering practice.
 
